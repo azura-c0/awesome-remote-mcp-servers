@@ -4007,6 +4007,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   [![Hermoso MCP connector](https://glama.ai/mcp/connectors/io.github.hermoso-ai/hermoso/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.hermoso-ai/hermoso)
   🔓 - Research competitor ads, generate image and video ads, schedule social posts and run paid ad campaigns.
 
+- [Gummble Ads](https://gummbleads.com/mcp/) `https://app.gummbleads.com/mcp`
+  [![Gummble Ads MCP connector](https://glama.ai/mcp/connectors/com.gummbleads/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gummbleads/mcp)
+  🔐 - Search 25,600+ TikTok & Reels mobile app ads across 650 apps, pull playbooks, benchmarks, and 9:16 UGC briefs.
+
 - [Honeyfield Marketing MCP](https://marketing-mcp.honeyfield.at) `https://mcp.ads.honeyfield.at/mcp`
   [![Honeyfield Marketing MCP MCP connector](https://glama.ai/mcp/connectors/at.honeyfield/marketing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/at.honeyfield/marketing-mcp)
   🔐 - Google Ads, GA4, Search Console, Meta and LinkedIn Ads for agencies, one workspace per client, writes after approval.
